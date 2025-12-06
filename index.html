@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySoundBoard</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <div class="nav1">
+                SoundBoardOP
+            </div>
+        </div>
+    </nav>
+
+    <div class="soundbox">
+
+        <div class="box1">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">THROAT CLEARING</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-prabhu">
+            </div>
+        </div>
+
+        <div class="box2">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">DOGYYYY</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-angry-dog">
+            </div>
+        </div>
+
+        <div class="box3">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">LAUGHSSSS</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-laugh">
+            </div>
+        </div>
+
+        <div class="box4">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">SCREAMMMM</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-dun">
+            </div>
+        </div>
+
+        <div class="box5">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">HORRORRRR</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-modi">
+            </div>
+        </div>
+
+        <div class="box6">
+            <i class="fa-solid fa-play play-icon"></i>
+            <span class="label">LOSERRRR</span>
+
+            <div class="controls">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="1" step="0.01" value="1"
+                    class="volume-slider" data-audio="audio-police">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- AUDIO FILES -->
+    <audio id="audio-dun" src="scream.mp3"></audio>
+    <audio id="audio-angry-dog" src="dog.mp3"></audio>
+    <audio id="audio-laugh" src="laugh.mp3"></audio>
+    <audio id="audio-police" src="loser.mp3"></audio>
+    <audio id="audio-modi" src="horror.mp3"></audio>
+    <audio id="audio-prabhu" src="throat.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

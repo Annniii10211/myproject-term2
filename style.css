@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    font-family: "Nova Square", sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.navbar {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.nav1 {
+    color: #00d2ff;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.7);
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.soundbox {
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    flex: 1;
+}
+.soundbox > div {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.soundbox > div:hover {
+    transform: translateY(-5px) scale(1.02);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #00d2ff;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.4), inset 0 0 20px rgba(0, 210, 255, 0.1);
+    cursor: pointer;
+}
+
+.soundbox > div:active {
+    transform: scale(0.98);
+}
+.soundbox .icon {
+    font-size: 3.5rem;
+    color: #e0e0e0;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+.soundbox > div:hover .icon {
+    color: #00d2ff; 
+    text-shadow: 0 0 15px #00d2ff;
+}
+
+.soundbox .label {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+}
+.soundbox > div.controls-card {
+    border-color: rgba(255, 165, 0, 0.5);
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 0 20px;
+}
+input[type=range] {
+    -webkit-appearance: none;
+    width: 100%;
+    background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: #00d2ff;
+    box-shadow: 0 0 10px #00d2ff;
+    cursor: pointer;
+    margin-top: -8px; 
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+}
